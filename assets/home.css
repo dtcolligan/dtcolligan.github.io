@@ -1,5 +1,5 @@
 /* Home page only. Loaded after style.css, so post pages are untouched. */
-:root { --ground: #fbfaf7; --navy: #1f3f63; --navy-soft: #e9eff5; --mid: #474747; --faint: #72706a; --rule: #d9d5cb; }
+:root { --ground: #fbfaf7; --navy: #1f3f63; --mid: #474747; --faint: #72706a; --rule: #d9d5cb; }
 body.home { background: var(--ground); line-height: 1.6; }
 .home .page { max-width: 780px; margin: 0 auto; padding: 48px 28px 72px; }
 .home a { color: var(--navy); }
@@ -30,7 +30,6 @@ body.home { background: var(--ground); line-height: 1.6; }
 .home .title { font-size: 1.02rem; line-height: 1.45; color: var(--text); }
 .home .rows p { font-family: var(--font-sans); font-size: 0.86rem; line-height: 1.55; color: var(--mid); margin: 4px 0 0; }
 .home .rows .also { display: flex; flex-wrap: wrap; gap: 4px 16px; }
-.home .rows li.lead { background: var(--navy-soft); margin: 0 -14px; padding: 14px; border-radius: 3px; border-bottom-color: transparent; }
 .home .more { font-family: var(--font-sans); font-size: 0.84rem; margin: 12px 0 0; }
 
 @media (max-width: 620px) {
