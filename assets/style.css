@@ -1,15 +1,15 @@
 :root {
-  --bg:         #ffffff;   /* page ground */
-  --panel:      #f9f5ec;   /* cream: figure panels, table wraps, code blocks only */
+  --bg:         #fbfaf7;   /* page ground */
+  --panel:      #ffffff;   /* white: figure panels, table wraps, code blocks only */
   --text:       #1a1a1a;
   --text-2:     #55534d;
-  --muted:      #777777;
-  --border:     #e0dacb;
-  --link:       #2e8b8b;
-  --link-hover: #206868;
-  --code-bg:    #2e8b8b14;
+  --muted:      #6f6d67;
+  --border:     #d9d5cb;
+  --link:       #1f3f63;
+  --link-hover: #16304c;
+  --code-bg:    #1f3f6312;
 
-  /* chart tokens, validated against the cream surface */
+  /* chart tokens, for the white panel surface */
   --s1:     #2a78d6;
   --s2:     #eb6834;
   --s3:     #1baf7a;
@@ -41,15 +41,15 @@ body {
   background: var(--bg);
   color: var(--text);
   font-family: var(--font-serif);
-  line-height: 1.45;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
 
-.container { max-width: 700px; margin: 0 auto; padding-left: 20px; padding-right: 20px; }
+.container { max-width: 780px; margin: 0 auto; padding-left: 28px; padding-right: 28px; }
 
 /* ------------------------------------------------------------------ nav */
 .navbar {
-  max-width: 700px; margin: 0 auto; padding: 34px 20px 0;
+  max-width: 780px; margin: 0 auto; padding: 44px 28px 0;
   display: flex; align-items: baseline; justify-content: space-between; gap: 20px;
   font-family: var(--font-sans);
 }
@@ -72,7 +72,7 @@ main { padding-top: 64px; padding-bottom: 20px; }
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-h1 { font-size: 2.2em; line-height: 1.2; margin: 0 0 0.1em; font-weight: bold; }
+h1 { font-size: 2.15rem; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 0.2em; font-weight: 400; }
 h2 {
   margin-top: 2em; margin-bottom: 0.7em;
   font-size: 1.2em; line-height: 1.3;
@@ -97,16 +97,15 @@ li { margin-bottom: 0.4em; }
 }
 .post-endmark { text-align: center; color: var(--muted); margin: 3.4em 0 0; }
 
-/* post pages: <main class="container post">. Title and date centred,
-   prose stays left. */
-.post h1 { text-align: center; margin-top: 2.5rem; }
-.post h1 + .post-meta { text-align: center; margin-bottom: 3.5rem; }
+/* post pages: <main class="container post">. Title and date
+   sit left above a rule, as on the home page. */
+.post h1 + .post-meta { padding-bottom: 1.6rem; border-bottom: 1.5px solid var(--text); margin-bottom: 2.4rem; }
 
 code { font-family: var(--font-mono); font-size: 0.82em;
        background: var(--code-bg); padding: 1px 4px; border-radius: 3px; }
 code.fn { background: none; padding: 0; font-weight: bold; color: var(--text); }
 pre {
-  background: var(--panel); padding: 1rem 1.25rem; border-radius: 2px;
+  background: var(--panel); padding: 1rem 1.25rem; border: 1px solid var(--border); border-radius: 3px;
   overflow-x: auto; margin: 1.6em 0;
   font-family: var(--font-mono); font-size: 0.82em; line-height: 1.5;
 }
@@ -117,7 +116,7 @@ hr { border: none; border-top: 1px solid var(--border); margin: 2.8em 0; }
 /* --------------------------------------------------------------- tables */
 .tablewrap {
   overflow-x: auto; margin: 1.6em 0;
-  background: var(--panel); padding: 0.5rem 1.25rem; border-radius: 2px;
+  background: var(--panel); padding: 0.5rem 1.25rem; border: 1px solid var(--border); border-radius: 3px;
 }
 table { border-collapse: collapse; width: 100%;
         font-family: var(--font-sans); font-size: 0.8em; }
@@ -129,7 +128,7 @@ tr:last-child td { border-bottom: none; }
 
 /* -------------------------------------------------------------- figures */
 /*
-   Figure component. Panel on the cream surface, caption in sans beneath,
+   Figure component. Panel on a white surface, caption in sans beneath,
    left-aligned. Markup:
 
      <figure class="fig">
@@ -151,10 +150,10 @@ figcaption code { background: none; padding: 0; }
 
 .fig { margin: 2.6em 0; }
 .fig-panel {
-  background: var(--panel); padding: 1.5rem; border-radius: 2px;
+  background: var(--panel); padding: 1.5rem; border: 1px solid var(--border); border-radius: 3px;
 }
 .fig-panel img, .fig-panel svg { max-width: 100%; height: auto; display: block; }
-.fig-panel .tablewrap { background: none; padding: 0; margin: 0; }
+.fig-panel .tablewrap { background: none; border: none; padding: 0; margin: 0; }
 /* .fig-annot: for a chart whose right-hand annotations run past its
    viewBox (overflow: visible lets them hang out); reserves a gutter so
    they stay on the panel. Better fixed by widening the viewBox. */
@@ -193,6 +192,7 @@ svg.chart text      { fill: var(--chart-text); font-size: 11px; }
 svg.chart text.val  { fill: var(--chart-label); font-size: 11px; font-variant-numeric: tabular-nums; }
 svg.chart text.cat,
 svg.chart text.ttl  { fill: var(--text); font-size: 12.5px; font-weight: 600; }
+svg.chart text[fill="#ffffff"] { fill: #ffffff; }   /* value label inside a dark bar */
 svg.chart .grid      { stroke: var(--chart-grid); stroke-width: 1; }
 svg.chart .axis      { stroke: var(--chart-axis); stroke-width: 1; }
 svg.chart .rule      { stroke: var(--text-2); stroke-width: 1.5; }
@@ -204,18 +204,18 @@ svg.chart .band      { stroke: var(--bg); stroke-width: 2; stroke-linejoin: roun
 
 /* ------------------------------------------------------------ post list */
 .post-list { list-style: none; padding: 0; margin: 0; }
-.post-list li { margin-bottom: 2.2em; }
-.post-list .date {
-  font-family: var(--font-sans); font-size: 0.8rem; color: var(--muted); display: block;
+.post-list { border-top: 1px solid var(--border); }
+.post-list li {
+  display: grid; grid-template-columns: 150px minmax(0, 1fr); column-gap: 18px;
+  margin: 0; padding: 16px 0; border-bottom: 1px solid var(--border);
 }
-.post-list .title { font-weight: bold; font-size: 1.05em; margin: 0.1em 0 0.2em; }
-.post-list .title a { color: var(--text); }
-.post-list .title a:hover { color: var(--link); }
-.post-list p { margin: 0; color: var(--text-2); }
+.post-list .date { font-family: var(--font-mono); font-size: 0.74rem; color: var(--muted); padding-top: 0.35em; grid-row: span 2; }
+.post-list .title { font-size: 1.08rem; line-height: 1.45; }
+.post-list p { font-family: var(--font-sans); font-size: 0.88rem; line-height: 1.55; margin: 4px 0 0; color: var(--text-2); }
 
 /* --------------------------------------------------------------- footer */
 .site-footer {
-  max-width: 700px; margin: 4.5em auto 0; padding: 20px 20px 56px;
+  max-width: 780px; margin: 4.5em auto 0; padding: 20px 28px 56px;
   border-top: 1px solid var(--border);
   font-family: var(--font-sans); font-size: 0.85rem; color: var(--muted);
   display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
@@ -237,10 +237,10 @@ svg.chart .band      { stroke: var(--bg); stroke-width: 2; stroke-linejoin: roun
 .links a { margin-right: 1.4em; }
 
 @media (max-width: 620px) {
-  .container, .navbar { padding-left: 16px; padding-right: 16px; }
+  .container, .navbar, .site-footer { padding-left: 18px; padding-right: 18px; }
   h1 { font-size: 1.75em; }
   main { padding-top: 40px; }
-  .post h1 { margin-top: 1.5rem; }
   .fig-panel { padding: 1rem; }
   .fig-annot .fig-panel { padding-right: 3rem; }
+  .post-list li { grid-template-columns: 1fr; }
 }
