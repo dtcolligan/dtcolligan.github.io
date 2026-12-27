@@ -6,6 +6,8 @@ body.home { background: var(--ground); line-height: 1.6; }
 .home h1 { font-size: 2.15rem; font-weight: 400; letter-spacing: -0.02em; margin: 0; }
 
 .home .mast { display: flex; justify-content: space-between; gap: 28px; padding-bottom: 26px; border-bottom: 1.5px solid var(--text); }
+.home .photo { width: 112px; height: 112px; object-fit: cover; border-radius: 3px; flex: none; }
+.home .who { flex: 1; min-width: 0; }
 .home .roles { list-style: none; padding: 0; margin: 14px 0 0; font-family: var(--font-sans); font-size: 0.84rem; color: var(--mid); }
 .home .roles li { margin: 0 0 4px; }
 .home .roles strong { color: var(--text); font-weight: 600; }
