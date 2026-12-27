@@ -4,110 +4,97 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dom Colligan</title>
-<meta name="description" content="I like evaluations, data and post-training.">
+<meta name="description" content="Student researcher at the Thomson Reuters-Imperial Frontier AI Research Lab, studying Economics, Finance and Data Science at Imperial College London.">
 <link rel="canonical" href="https://dtcolligan.com/">
 <meta property="og:title" content="Dom Colligan">
-<meta property="og:description" content="I like evaluations, data and post-training.">
+<meta property="og:description" content="Student researcher at the Thomson Reuters-Imperial Frontier AI Research Lab, studying Economics, Finance and Data Science at Imperial College London.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dtcolligan.com/">
 <link rel="alternate" type="application/atom+xml" title="Dom Colligan — Atom Feed" href="/feeds/atom.xml">
 <link rel="stylesheet" href="/assets/style.css?v=tmalign1">
+<link rel="stylesheet" href="/assets/home.css?v=1">
 </head>
-<body>
-<nav class="navbar" aria-label="Primary navigation">
-  <span></span>
-  <div class="nav-links">
-    <a href="/" class="nav-link active" aria-current="page">Home</a>
-    <a href="/posts/" class="nav-link">Posts</a>
-    <a href="https://github.com/dtcolligan" class="nav-link">GitHub</a>
+<body class="home">
+<main class="page">
+
+<header class="mast">
+  <div>
+    <h1>Dom Colligan</h1>
+    <ul class="roles">
+      <li><strong>Student Researcher</strong> · Thomson Reuters-Imperial Frontier AI Research Lab</li>
+      <li><strong>Research Fellow</strong> · SPAR</li>
+      <li><strong>BSc Economics, Finance and Data Science</strong> · Imperial College London</li>
+    </ul>
   </div>
-</nav>
-
-<main class="container">
-<h1>Dom Colligan</h1>
-<p class="tagline">I like evaluations, data and post-training.</p>
-
-<p>
-    Economics, Finance and Data Science at Imperial College London.
-</p>
-
-<h2>Work</h2>
-
-<div class="work">
-    <div class="work-title"><a href="/posts/suitesmith/">Suitesmith</a></div>
-    <p>
-        An RL environment which trains a model to write test suites for
-        functions which operate on structured data. Post-trained Qwen3.5-4B on it with
-        GRPO: 20 steps took it from 0.41 to 0.88 on the held-out split, level
-        with an untrained 8B on the families it trained on. I evaluated the
-        checkpoint twice and the two runs disagree by 0.13 on the unseen
-        family, which is written up rather than tidied away.
-    </p>
-    <p class="meta">
-        <a href="/posts/suitesmith/">Write-up</a> ·
-        <a href="https://github.com/dtcolligan/suitesmith">code</a> ·
-        <a href="https://huggingface.co/dtcolligan/suitesmith-qwen3.5-4b-run1-step20">weights</a>
-    </p>
-</div>
-
-<div class="work">
-    <div class="work-title">Told or Enforced</div>
-    <p>
-        A pre-registered study of when telling an agent the rules substitutes
-        for enforcing them. Eight models, four open-weight families, a
-        stronger and a weaker sibling in each. Telling raises the first-action
-        safe rate in every family, but enforcement still adds on top of
-        telling, and it is nearly all of the barrier in the weak families.
-    </p>
-    <p class="meta">First author. Preprint coming.</p>
-</div>
-
-<div class="work">
-    <div class="work-title">
-        <a href="https://github.com/dtcolligan/governed-agent-bench">GovernedAgentBench</a>
-    </div>
-    <p>
-        39 tasks over an agent harness, with a deterministic offline grader
-        and every trajectory released. Built to separate two things that
-        usually get measured together: what the model was told, and what the
-        runtime would actually let it do.
-    </p>
-    <p class="meta">Public, MIT licensed. Tag <code>gab-runtime-1.0.1</code>.</p>
-</div>
-
-<div class="work">
-    <div class="work-title">
-        <a href="https://github.com/dtcolligan/ml-from-scratch">ml-from-scratch</a>
-    </div>
-    <p>
-        Core ML implemented in pure Python from first principles, working up
-        from gradient descent toward autograd and networks.
-    </p>
-</div>
-
-<h2>Now</h2>
-<div class="now">
-    <p>
-        <strong>July 2026.</strong> AI and Data Science Intern at Let Tech
-        Solutions, where I own an evaluation for a production agent workflow.
-        Research assistant at the IDEA Lab, Imperial.
-    </p>
-</div>
-
-<p class="links">
+  <nav class="contact" aria-label="Links">
+    <a href="mailto:dtcolligan@gmail.com">Email</a>
     <a href="https://github.com/dtcolligan">GitHub</a>
     <a href="https://x.com/DominicColligan">X</a>
-    <a href="mailto:dtcolligan@gmail.com">Email</a>
-</p>
-</main>
+    <a href="https://www.linkedin.com/in/dominic-colligan-6aaa58371/">LinkedIn</a>
+    <a href="/posts/">Posts</a>
+  </nav>
+</header>
 
-<footer class="site-footer">
-  <span>Dom Colligan</span>
-  <span>
-    <a href="https://github.com/dtcolligan">GitHub</a> ·
-    <a href="https://x.com/DominicColligan">X</a> ·
-    <a href="mailto:dtcolligan@gmail.com">Email</a>
-  </span>
-</footer>
+<section class="about">
+  <h2>Research</h2>
+  <p>
+    I am a student researcher at the Thomson Reuters-Imperial Frontier AI Research Lab, where I work with
+    <a href="https://jonathan-schwarz.github.io/">Jonathan Schwarz</a> on foundational machine learning and AI safety.
+    I am in the second year of my degree at Imperial.
+  </p>
+  <p>
+    I like evaluations, data and post-training. I build RL environments and benchmarks, and I am interested in how the
+    data behind them decides what a model learns and what an evaluation measures.
+  </p>
+  <p>
+    I am also a research fellow at SPAR, working on AI control in settings with more than one agent.
+  </p>
+</section>
+
+<section class="news">
+  <h2>News</h2>
+  <ul class="rows">
+    <li><span class="when">Dec 2026</span><span class="what">Joined the Thomson Reuters-Imperial Frontier AI Research Lab as a student researcher.</span></li>
+    <li><span class="when">Sep 2026</span><span class="what">Started as a research fellow at SPAR.</span></li>
+    <li><span class="when">Sep 2026</span><span class="what">Released <a href="/posts/suitesmith/">Suitesmith</a>, an RL environment and training run.</span></li>
+    <li><span class="when">Jul 2026</span><span class="what">Joined Let Tech Solutions in Edinburgh for the summer as an AI and Data Science Intern.</span></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Selected work</h2>
+  <ul class="rows">
+    <li class="lead">
+      <span class="when">2026</span>
+      <div>
+        <div class="title">Suitesmith: an RL environment for writing test suites</div>
+        <p>Trains a model to write test suites for functions which operate on structured data. 20 steps of GRPO took Qwen3.5-4B from 0.41 to 0.88 on the held-out split.</p>
+        <p class="also"><a href="/posts/suitesmith/">write-up</a><a href="https://github.com/dtcolligan/suitesmith">code</a><a href="https://huggingface.co/dtcolligan/suitesmith-qwen3.5-4b-run1-step20">weights</a></p>
+      </div>
+    </li>
+    <li>
+      <span class="when">2026</span>
+      <div>
+        <div class="title">Told or Enforced</div>
+        <p>A case study of when telling an agent a rule can replace enforcing it, across eight models. Built on GovernedAgentBench, a benchmark I made for it.</p>
+        <p class="also"><a href="https://github.com/dtcolligan/governed-agent-bench">benchmark</a></p>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Writing</h2>
+  <ul class="rows">
+    <li><span class="when">Sep 2026</span><div class="title"><a href="/posts/scheme/">SCHEME: a review</a></div></li>
+    <li><span class="when">Sep 2026</span><div class="title"><a href="/posts/dece/">DeCE: a review</a></div></li>
+    <li><span class="when">Sep 2026</span><div class="title"><a href="/posts/scales-plus-plus/">Scales++: a review</a></div></li>
+    <li><span class="when">Sep 2026</span><div class="title"><a href="/posts/measuring-what-matters/">Measuring what Matters: a review</a></div></li>
+    <li><span class="when">Sep 2026</span><div class="title"><a href="/posts/gdpval/">GDPval: a review</a></div></li>
+  </ul>
+  <p class="more"><a href="/posts/">All posts</a></p>
+</section>
+
+</main>
 </body>
 </html>
